@@ -280,6 +280,7 @@ A curated list of resources for NLP (Natural Language Processing) for Chinese
 
 - [People's Daily & Children's Fairy Tale](https://github.com/ymcui/Chinese-Cloze-RC) PD&CFT: A Chinese Reading Comprehension Dataset
 - [中文维基23万高质量词条-更新至23年7月-已过滤敏感或争议性信息](https://huggingface.co/datasets/pleisto/wikipedia-cn-20230720-filtered)
+- [中国制造业51行业公开知识库与双语工业语料 (China Manufacturing KB v0.1)](https://zhizaofde.com/wiki/) 按国标 GB/T 4754-2017 整理 31 大类 51 个制造业细分行业共 714 篇结构化文档（双语术语、工艺成本、安规标准与问答，CC BY 4.0，含 [GitHub 仓库](https://github.com/life908/china-manufacturing-knowledge-base) 与 [JSONL 数据集](https://huggingface.co/datasets/lifexw89/china-manufacturing-knowledge-base)）
 <br />
 <br />
 
