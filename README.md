@@ -78,6 +78,8 @@ A curated list of resources for NLP (Natural Language Processing) for Chinese
 
 - [spaCy](https://spacy.io/) (Python) Industrial-Strength Natural Language Processing with a [online course](https://course.spacy.io/)
 
+- [arXiv Preprints Research MCP](https://www.mcpstamp.com/free-servers/arxiv-preprints-research-mcp/) (MCP) Public MCP server for searching arXiv NLP preprints, reading abstracts, and pulling citations from AI clients.
+
 - [textacy](https://github.com/chartbeat-labs/textacy) (Python) NLP, before and after spaCy
 
 - [OpenNLP](https://opennlp.apache.org/) (Java) A machine learning based toolkit for the processing of natural language text.
